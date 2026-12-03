@@ -1,7 +1,7 @@
 {
     "name": "Deep Waters",
-    "description": "Ocean-blue surfaces with white text and icons. Expanded legacy color coverage.",
-    "version": "3.1.0",
+    "description": "Deep Waters ocean-blue surfaces and white foregrounds across legacy and modern Discord color tokens. Contrast repair edition.",
+    "version": "3.3.0",
     "authors": [
         {
             "name": "Cyclone",
@@ -129,70 +129,60 @@
             "#FFFFFF",
             "#FFFFFF"
         ],
-        "TEXT_INVERSE": [
-            "#FFFFFF",
-            "#FFFFFF",
-            "#FFFFFF"
-        ],
-        "ICON_INVERSE": [
-            "#FFFFFF",
-            "#FFFFFF",
-            "#FFFFFF"
-        ],
         "HEADER_SECONDARY": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "TEXT_SECONDARY": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "TEXT_TERTIARY": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "TEXT_MUTED": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "TEXT_SUBTLE": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "ICON_TERTIARY": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "ICON_MUTED": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "INTERACTIVE_MUTED": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "INPUT_PLACEHOLDER_TEXT": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "CHANNEL_TEXT_AREA_PLACEHOLDER": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "SEARCH_POPOUT_HEADER": [
             "#DCEBFA",
@@ -200,84 +190,84 @@
             "#DCEBFA"
         ],
         "REACTION_TEXT": [
-            "#DCEBFA",
-            "#DCEBFA",
-            "#DCEBFA"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "TEXT_LINK": [
-            "#A8D8FF",
-            "#A8D8FF",
-            "#A8D8FF"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "TEXT_LINK_LOW_SATURATION": [
-            "#A8D8FF",
-            "#A8D8FF",
-            "#A8D8FF"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "TEXT_BRAND": [
-            "#A8D8FF",
-            "#A8D8FF",
-            "#A8D8FF"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "ICON_BRAND": [
-            "#A8D8FF",
-            "#A8D8FF",
-            "#A8D8FF"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "CONTROL_BRAND_FOREGROUND": [
-            "#A8D8FF",
-            "#A8D8FF",
-            "#A8D8FF"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "CONTROL_BRAND_FOREGROUND_NEW": [
-            "#A8D8FF",
-            "#A8D8FF",
-            "#A8D8FF"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "MENTION_FOREGROUND": [
-            "#A8D8FF",
-            "#A8D8FF",
-            "#A8D8FF"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "REACTION_TEXT_ME": [
-            "#A8D8FF",
-            "#A8D8FF",
-            "#A8D8FF"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "BACKGROUND_PRIMARY": [
-            "#232F40",
-            "#232F40",
-            "#232F40"
+            "#232A34",
+            "#232A34",
+            "#232A34"
         ],
         "BACKGROUND_MOBILE_PRIMARY": [
-            "#232F40",
-            "#232F40",
-            "#232F40"
+            "#232A34",
+            "#232A34",
+            "#232A34"
         ],
         "BG_BASE_PRIMARY": [
-            "#232F40",
-            "#232F40",
-            "#232F40"
+            "#232A34",
+            "#232A34",
+            "#232A34"
         ],
         "BACKGROUND_BASE_LOWER": [
-            "#232F40",
-            "#232F40",
-            "#232F40"
+            "#232A34",
+            "#232A34",
+            "#232A34"
         ],
         "CHAT_BACKGROUND": [
-            "#232F40",
-            "#232F40",
-            "#232F40"
+            "#232A34",
+            "#232A34",
+            "#232A34"
         ],
         "APP_BACKGROUND": [
-            "#232F40",
-            "#232F40",
-            "#232F40"
+            "#232A34",
+            "#232A34",
+            "#232A34"
         ],
         "HOME_BACKGROUND": [
-            "#232F40",
-            "#232F40",
-            "#232F40"
+            "#232A34",
+            "#232A34",
+            "#232A34"
         ],
         "CHAT_INPUT_CONTAINER_BACKGROUND": [
             "#232F40",
@@ -290,34 +280,34 @@
             "#232F40"
         ],
         "BACKGROUND_SECONDARY": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "BACKGROUND_MOBILE_SECONDARY": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "BG_BASE_SECONDARY": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "BACKGROUND_BASE_LOW": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "CHANNELS_BACKGROUND": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "CARD_PRIMARY_BG": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "PANEL_BG": [
             "#293B4D",
@@ -325,14 +315,14 @@
             "#293B4D"
         ],
         "BACKGROUND_FLOATING": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "MODAL_BACKGROUND": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "SEARCH_POPOUT_BACKGROUND": [
             "#293B4D",
@@ -340,59 +330,59 @@
             "#293B4D"
         ],
         "PROFILE_BODY_BACKGROUND": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "USER_PROFILE_OVERLAY_BACKGROUND": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "BG_SURFACE_OVERLAY": [
-            "#293B4D",
-            "#293B4D",
-            "#293B4D"
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
         ],
         "BACKGROUND_TERTIARY": [
-            "#1B2A39",
-            "#1B2A39",
-            "#1B2A39"
+            "#1C2531",
+            "#1C2531",
+            "#1C2531"
         ],
         "BG_BASE_TERTIARY": [
-            "#1B2A39",
-            "#1B2A39",
-            "#1B2A39"
+            "#1C2531",
+            "#1C2531",
+            "#1C2531"
         ],
         "BACKGROUND_BASE_LOWEST": [
-            "#1B2A39",
-            "#1B2A39",
-            "#1B2A39"
+            "#232A34",
+            "#232A34",
+            "#232A34"
         ],
         "BACKGROUND_CODE": [
-            "#1B2A39",
-            "#1B2A39",
-            "#1B2A39"
+            "#1C2531",
+            "#1C2531",
+            "#1C2531"
         ],
         "BG_SURFACE_SUNKEN": [
-            "#1B2A39",
-            "#1B2A39",
-            "#1B2A39"
+            "#1C2531",
+            "#1C2531",
+            "#1C2531"
         ],
         "VOICE_BACKGROUND": [
-            "#1B2A39",
-            "#1B2A39",
-            "#1B2A39"
+            "#1C2531",
+            "#1C2531",
+            "#1C2531"
         ],
         "INPUT_BACKGROUND": [
-            "#1B2A39",
-            "#1B2A39",
-            "#1B2A39"
+            "#1C2531",
+            "#1C2531",
+            "#1C2531"
         ],
         "CHANNELTEXTAREA_BACKGROUND": [
-            "#1B2A39",
-            "#1B2A39",
-            "#1B2A39"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "BACKGROUND_SECONDARY_ALT": [
             "#30475C",
@@ -400,24 +390,24 @@
             "#30475C"
         ],
         "BACKGROUND_SURFACE_HIGH": [
-            "#30475C",
-            "#30475C",
-            "#30475C"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "BG_SURFACE_RAISED": [
-            "#30475C",
-            "#30475C",
-            "#30475C"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "CARD_SECONDARY_BG": [
-            "#30475C",
-            "#30475C",
-            "#30475C"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
-            "#30475C",
-            "#30475C",
-            "#30475C"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "ACTIVITY_CARD_BACKGROUND": [
             "#30475C",
@@ -425,14 +415,14 @@
             "#30475C"
         ],
         "REDESIGN_CHAT_INPUT_BACKGROUND": [
-            "#30475C",
-            "#30475C",
-            "#30475C"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "EMBED_BACKGROUND": [
-            "#30475C",
-            "#30475C",
-            "#30475C"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "REACTION_BACKGROUND": [
             "#30475C",
@@ -445,9 +435,9 @@
             "#30475C"
         ],
         "TOAST_BACKGROUND": [
-            "#30475C",
-            "#30475C",
-            "#30475C"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "BACKGROUND_NESTED_FLOATING": [
             "#30475C",
@@ -465,14 +455,14 @@
             "#30475C"
         ],
         "BACKGROUND_SURFACE_HIGHER": [
-            "#39566F",
-            "#39566F",
-            "#39566F"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "BACKGROUND_SURFACE_HIGHEST": [
-            "#39566F",
-            "#39566F",
-            "#39566F"
+            "#344553",
+            "#344553",
+            "#344553"
         ],
         "BACKGROUND_MODIFIER_HOVER": [
             "#39566F",
@@ -740,14 +730,14 @@
             "#659BC51A"
         ],
         "TEXT_POSITIVE": [
-            "#83D9B4",
-            "#83D9B4",
-            "#83D9B4"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "ICON_POSITIVE": [
-            "#83D9B4",
-            "#83D9B4",
-            "#83D9B4"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "STATUS_POSITIVE": [
             "#83D9B4",
@@ -755,9 +745,9 @@
             "#83D9B4"
         ],
         "INFO_POSITIVE_FOREGROUND": [
-            "#83D9B4",
-            "#83D9B4",
-            "#83D9B4"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "VOICE_USER_SPEAKING": [
             "#83D9B4",
@@ -765,14 +755,14 @@
             "#83D9B4"
         ],
         "TEXT_WARNING": [
-            "#FFD58A",
-            "#FFD58A",
-            "#FFD58A"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "ICON_WARNING": [
-            "#FFD58A",
-            "#FFD58A",
-            "#FFD58A"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "STATUS_WARNING": [
             "#FFD58A",
@@ -780,19 +770,19 @@
             "#FFD58A"
         ],
         "INFO_WARNING_FOREGROUND": [
-            "#FFD58A",
-            "#FFD58A",
-            "#FFD58A"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "TEXT_DANGER": [
-            "#FFA1AB",
-            "#FFA1AB",
-            "#FFA1AB"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "ICON_DANGER": [
-            "#FFA1AB",
-            "#FFA1AB",
-            "#FFA1AB"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "STATUS_DANGER": [
             "#FFA1AB",
@@ -800,9 +790,9 @@
             "#FFA1AB"
         ],
         "INFO_DANGER_FOREGROUND": [
-            "#FFA1AB",
-            "#FFA1AB",
-            "#FFA1AB"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "VOICE_USER_MUTED": [
             "#FFA1AB",
@@ -840,14 +830,14 @@
             "#963F51"
         ],
         "INFO_HELP_FOREGROUND": [
-            "#8DC8F5",
-            "#8DC8F5",
-            "#8DC8F5"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "BUTTON_OUTLINE_BRAND_TEXT": [
-            "#8DC8F5",
-            "#8DC8F5",
-            "#8DC8F5"
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
         ],
         "BUTTON_OUTLINE_BRAND_BORDER": [
             "#8DC8F5",
@@ -878,84 +868,3929 @@
             "#FFFFFF",
             "#FFFFFF",
             "#FFFFFF"
+        ],
+        "CHANNEL_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_NAME_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_NAME_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_NAME_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_NAME_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_NAME_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_NAME_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_NAME_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_NAME_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_TEXT_HOVER": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_ICON_HOVER": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TEXT_CHANNEL_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TEXT_CHANNEL_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TEXT_CHANNEL_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TEXT_CHANNEL_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TEXT_INVERSE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ICON_INVERSE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_NAME_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_NAME_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_NAME_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_NAME_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_CATEGORY_NAME_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_CATEGORY_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CONTROL_SECONDARY_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CONTROL_SECONDARY_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CONTROL_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CONTROL_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CONTROL_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CONTROL_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_OUTLINE_PRIMARY_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_OUTLINE_PRIMARY_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_FILLED_BRAND_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_NAME_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "DM_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_NAME_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_DM_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NAVIGATION_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_BAR_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TAB_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "PROFILE_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "USER_PROFILE_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SERVER_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "GUILD_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHANNEL_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_CHANNEL_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SEARCH_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "VOICE_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "BUTTON_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_BUTTON_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "LIST_ITEM_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_LIST_ITEM_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "ACTION_SHEET_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MENU_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MODAL_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "TOAST_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "INPUT_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "CHAT_INPUT_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MESSAGE_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "THREAD_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "MEMBER_LIST_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "FRIEND_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "NOTIFICATION_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_NAVIGATION_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_TEXT_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_DEFAULT": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_NORMAL": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_MUTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_ACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_INACTIVE": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_SELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_UNSELECTED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_UNREAD": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_DISABLED": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "REDESIGN_TAB_BAR_ICON_SECONDARY": [
+            "#FFFFFF",
+            "#FFFFFF",
+            "#FFFFFF"
+        ],
+        "SETTINGS_BACKGROUND": [
+            "#232A34",
+            "#232A34",
+            "#232A34"
+        ],
+        "PROFILE_BACKGROUND": [
+            "#232A34",
+            "#232A34",
+            "#232A34"
+        ],
+        "USER_PROFILE_BACKGROUND": [
+            "#232A34",
+            "#232A34",
+            "#232A34"
+        ],
+        "DM_BACKGROUND": [
+            "#232A34",
+            "#232A34",
+            "#232A34"
+        ],
+        "FRIENDS_BACKGROUND": [
+            "#232A34",
+            "#232A34",
+            "#232A34"
+        ],
+        "INBOX_BACKGROUND": [
+            "#232A34",
+            "#232A34",
+            "#232A34"
+        ],
+        "SEARCH_BACKGROUND": [
+            "#232A34",
+            "#232A34",
+            "#232A34"
+        ],
+        "NOTIFICATION_BACKGROUND": [
+            "#232A34",
+            "#232A34",
+            "#232A34"
+        ],
+        "SERVER_LIST_BACKGROUND": [
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
+        ],
+        "GUILD_LIST_BACKGROUND": [
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
+        ],
+        "NAVIGATION_BACKGROUND": [
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
+        ],
+        "TAB_BAR_BACKGROUND": [
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
+        ],
+        "POPOUT_BACKGROUND": [
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
+        ],
+        "SETTINGS_CARD_BACKGROUND": [
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
+        ],
+        "ACTION_SHEET_BACKGROUND": [
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
+        ],
+        "MENU_BACKGROUND": [
+            "#2B3541",
+            "#2B3541",
+            "#2B3541"
+        ],
+        "CHAT_INPUT_BACKGROUND": [
+            "#344553",
+            "#344553",
+            "#344553"
         ]
     },
     "rawColors": {
-        "PRIMARY_100": "#FFFFFF",
-        "PRIMARY_130": "#FFFFFF",
-        "PRIMARY_160": "#F5FAFF",
-        "PRIMARY_200": "#F0F7FF",
-        "PRIMARY_230": "#E6F1FF",
-        "PRIMARY_260": "#E0EDFA",
-        "PRIMARY_300": "#DCEBFA",
-        "PRIMARY_330": "#D5E6F6",
-        "PRIMARY_345": "#CBDFF1",
-        "PRIMARY_360": "#C0D6EA",
-        "PRIMARY_400": "#ADC8DF",
-        "PRIMARY_430": "#9DBAD3",
-        "PRIMARY_460": "#8AAAC5",
-        "PRIMARY_500": "#7597B3",
-        "PRIMARY_530": "#62839F",
-        "PRIMARY_560": "#52738D",
-        "PRIMARY_600": "#39566F",
-        "PRIMARY_630": "#30475C",
-        "PRIMARY_645": "#2D4256",
-        "PRIMARY_660": "#293B4D",
-        "PRIMARY_700": "#263647",
-        "PRIMARY_730": "#232F40",
-        "PRIMARY_760": "#203041",
-        "PRIMARY_800": "#1B2A39",
-        "PRIMARY_830": "#192837",
-        "PRIMARY_860": "#172635",
-        "PRIMARY_900": "#152331",
-        "PLUM_1": "#FFFFFF",
-        "PLUM_2": "#FFFFFF",
-        "PLUM_3": "#F5FAFF",
-        "PLUM_4": "#F0F7FF",
-        "PLUM_5": "#E6F1FF",
-        "PLUM_6": "#E0EDFA",
-        "PLUM_7": "#DCEBFA",
-        "PLUM_8": "#D5E6F6",
-        "PLUM_9": "#CBDFF1",
-        "PLUM_10": "#C0D6EA",
-        "PLUM_11": "#ADC8DF",
-        "PLUM_12": "#9DBAD3",
-        "PLUM_13": "#8AAAC5",
-        "PLUM_14": "#7597B3",
-        "PLUM_15": "#62839F",
-        "PLUM_16": "#52738D",
-        "PLUM_17": "#39566F",
-        "PLUM_18": "#30475C",
-        "PLUM_19": "#2D4256",
-        "PLUM_20": "#293B4D",
-        "PLUM_21": "#263647",
-        "PLUM_22": "#232F40",
-        "PLUM_23": "#203041",
-        "PLUM_24": "#1B2A39",
-        "NEUTRAL_1": "#FFFFFF",
-        "NEUTRAL_2": "#FFFFFF",
-        "NEUTRAL_3": "#F5FAFF",
-        "NEUTRAL_4": "#F0F7FF",
-        "NEUTRAL_5": "#E6F1FF",
-        "NEUTRAL_6": "#E0EDFA",
-        "NEUTRAL_7": "#DCEBFA",
-        "NEUTRAL_8": "#D5E6F6",
-        "NEUTRAL_9": "#CBDFF1",
-        "NEUTRAL_10": "#C0D6EA",
-        "NEUTRAL_11": "#ADC8DF",
-        "NEUTRAL_12": "#9DBAD3",
-        "NEUTRAL_13": "#8AAAC5",
-        "NEUTRAL_14": "#7597B3",
-        "NEUTRAL_15": "#62839F",
-        "NEUTRAL_16": "#52738D",
-        "NEUTRAL_17": "#39566F",
-        "NEUTRAL_18": "#30475C",
-        "NEUTRAL_19": "#2D4256",
-        "NEUTRAL_20": "#293B4D",
-        "NEUTRAL_21": "#263647",
-        "NEUTRAL_22": "#232F40",
-        "NEUTRAL_23": "#203041",
-        "NEUTRAL_24": "#1B2A39",
         "BRAND_100": "#FFFFFF",
         "BRAND_130": "#F5FAFF",
         "BRAND_160": "#E6F1FF",
