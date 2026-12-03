@@ -1,0 +1,16 @@
+{
+    "format": 1,
+    "id": "com.deepwaters.theme",
+    "name": "Deep Waters",
+    "description": "An immersive aquatic theme for Discord.",
+    "version": "3.0.0",
+    "authors": [
+        "Cyclone <605791172530536449>"
+    ],
+    "dependencies": {
+        "valenced.api.themes": {
+            "version": ">=1.0",
+            "optional": false
+        }
+    }
+}
